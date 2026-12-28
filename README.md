@@ -10,5 +10,8 @@ An application for displaying recipes using TheMealDB API
 - **Random Recipe of the Day** – Displays a randomly selected recipe each time.
 
 ## Screenshots
+![image alt](https://github.com/matejhub/recepie_app/blob/295dbad3e71723840b2f78539a8ef7dd3056889b/lib/sliki%20lab2/Home.png)
 
+![image alt](https://github.com/matejhub/recepie_app/blob/295dbad3e71723840b2f78539a8ef7dd3056889b/lib/sliki%20lab2/Category.png)
 
+![image alt](https://github.com/matejhub/recepie_app/blob/295dbad3e71723840b2f78539a8ef7dd3056889b/lib/sliki%20lab2/Detail.png)
